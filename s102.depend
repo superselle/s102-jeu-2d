@@ -1,0 +1,45 @@
+# depslib dependency file v1.0
+1771878333 source:c:\users\samue\onedrive\images\c++\s102\src\dictionnaire.cpp
+	"Tuile.h"
+	"Dictionnaire.h"
+
+1771878333 source:c:\users\samue\onedrive\images\c++\s102\src\image.cpp
+	<SDL_image.h>
+	<exception>
+	"Image.h"
+
+1771878333 source:c:\users\samue\onedrive\images\c++\s102\src\main.cpp
+	<vector>
+	"Personnage.h"
+	"Moteur.h"
+	"Image.h"
+	"Dictionnaire.h"
+	"Niveau.h"
+
+1771878333 source:c:\users\samue\onedrive\images\c++\s102\src\moteur.cpp
+	<SDL_image.h>
+	"Moteur.h"
+
+1771878333 source:c:\users\samue\onedrive\images\c++\s102\src\niveau.cpp
+	"Tuile.h"
+	"Dictionnaire.h"
+	"Niveau.h"
+	<fstream>
+	<sstream>
+
+1771878333 source:c:\users\samue\onedrive\images\c++\s102\src\objet.cpp
+	<string>
+	"Objet.h"
+	"Image.h"
+	"Dictionnaire.h"
+
+1771878333 source:c:\users\samue\onedrive\images\c++\s102\src\personnage.cpp
+	"Personnage.h"
+	"Image.h"
+	"Niveau.h"
+
+1771878333 source:c:\users\samue\onedrive\images\c++\s102\src\tuile.cpp
+	"Tuile.h"
+	<fstream>
+	<sstream>
+
