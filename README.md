@@ -194,22 +194,7 @@ Pour exécuter le binaire, les DLL doivent être accessibles (dans le PATH ou à
 
 ---
 
-## 📸 Ajouter une image du jeu dans ce README
-
-Oui, c’est possible et recommandé.
-
-### Option simple (locale)
-1. Créer un dossier `assets/screenshots/`.
-2. Ajouter une capture, par exemple `assets/screenshots/gameplay.png`.
-3. Insérer ce bloc dans le README :
-
-```md
-<p align="center">
-  <img src="assets/screenshots/gameplay.png" alt="Gameplay" width="720"/>
-</p>
-```
-
-### Zone d’aperçu prête à l’emploi
+### Zone d’aperçu
 
 <p align="center">
   <img src="assets/screenshots/game.png" alt="Gameplay (ajouter l'image pour affichage)" width="720"/>
@@ -229,3 +214,4 @@ Oui, c’est possible et recommandé.
 Ce projet est distribué sous licence **propriétaire / tous droits réservés**.
 
 Voir le fichier `LICENSE` pour les conditions complètes d’utilisation.
+
