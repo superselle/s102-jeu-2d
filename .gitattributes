@@ -1,0 +1,3 @@
+# Ignorer le dossier SDL2 dans les statistiques de langage
+SDL2/* linguist-vendored
+assets/* linguist-documentation
